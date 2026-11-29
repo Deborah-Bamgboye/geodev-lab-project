@@ -38,3 +38,8 @@ confirmation in [week five screen shot](screenshots/week5.png)
 ## Month 3: Geospatial Python and automation
 ### Week 10:
 - GeoPandas, layers as tables
+
+### Week 11:
+
+### Week 12 :
+Raters. Computed index for Lagos Mainland and summaarised it per ward.
