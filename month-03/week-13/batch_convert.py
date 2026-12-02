@@ -10,7 +10,7 @@ import geopandas as gpd
 import pandas as pd
 
 INPUT_FOLDER = Path("data/raw/lga_facilities")
-OUTPUT_FOLDER = Path("data/processed/laga_points")
+OUTPUT_FOLDER = Path("data/processed/lga_points")
 SUMMARY_FILE = Path("month-03/week-13/batch_summary.csv")
 LOG_FILE = Path("month-03/week-13/batch_run.log")
 WORKING_CRS = "EPSG:32631"

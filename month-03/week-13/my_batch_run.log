@@ -1,0 +1,5 @@
+2026-12-02 16:49:53,656 INFO Reprojected GRID3_NGA_health_facilities_v2_0_7728521772236428111.gpkg: 51022 features
+2026-12-02 16:50:10,693 INFO Reprojected NGA_Ward_Boundaries_5671971942139727902.gpkg: 9410 features
+2026-12-02 16:50:11,968 INFO Reprojected OSM-Highway.gpkg: 2493 features
+2026-12-02 16:50:12,739 INFO Reprojected lagos_mainland_wards.gpkg: 18 features
+2026-12-02 16:50:12,780 INFO Finished 4 files in 38.4 seconds

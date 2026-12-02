@@ -42,4 +42,8 @@ confirmation in [week five screen shot](screenshots/week5.png)
 ### Week 11:
 
 ### Week 12 :
-Raters. Computed index for Lagos Mainland and summaarised it per ward.
+Rasters. Computed index for Lagos Mainland and summaarised it per ward.
+
+### Week 13 :
+ Batch processing and automation. 
+ - Had a demo in [paths_demo.py](./month-03/week-13/paths_demo.py) and made the batch automation script [batch_convert.py](./month-03/week-13/batch_convert.py). Runs recorded in [batch_run.log](./month-03/week-13/batch_run.log) and details are recorded in [batch_summary.csv](./month-03/week-13/batch_summary.csv)
